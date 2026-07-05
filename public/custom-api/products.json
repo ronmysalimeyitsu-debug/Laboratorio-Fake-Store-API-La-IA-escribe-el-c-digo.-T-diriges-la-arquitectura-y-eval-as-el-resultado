@@ -1,0 +1,38 @@
+[
+  {
+    "id": 101,
+    "title": "Cafetera Retro 2000",
+    "category": "Cocina vintage",
+    "price": 129.99,
+    "image": "https://images.unsplash.com/photo-1517686469429-8c1a1d9941d9?auto=format&fit=crop&w=500&q=80",
+    "description": "Una cafetera estilizada para tu cocina moderna con personalidad retro.",
+    "rating": { "rate": 4.9, "count": 112 }
+  },
+  {
+    "id": 102,
+    "title": "Silla Lunar",
+    "category": "Decoración",
+    "price": 89.9,
+    "image": "https://images.unsplash.com/photo-1549187774-b4e9b0445bda?auto=format&fit=crop&w=500&q=80",
+    "description": "Silla ergonómica con diseño inspirado en la luna y detalles dorados.",
+    "rating": { "rate": 4.7, "count": 74 }
+  },
+  {
+    "id": 103,
+    "title": "Set Cuadernos Nómada",
+    "category": "Papelería premium",
+    "price": 45.0,
+    "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=500&q=80",
+    "description": "Cuadernos de viaje con hojas de papel crema y cubierta artesanal.",
+    "rating": { "rate": 4.8, "count": 95 }
+  },
+  {
+    "id": 104,
+    "title": "Lámpara Aurora",
+    "category": "Iluminación",
+    "price": 74.5,
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=500&q=80",
+    "description": "Lámpara de ambiente con tonos cálidos y difusor de vidrio opal.",
+    "rating": { "rate": 4.6, "count": 59 }
+  }
+]
